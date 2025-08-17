@@ -31,8 +31,9 @@ message VideoFrame {
     EncodedVideoFrames h265s = 11;
     EncodedVideoFrames vp8s = 12;
     EncodedVideoFrames av1s = 13;
+    EncodedVideoFrames mjpegs = 14;
   }
-  int32 display = 14;
+  int32 display = 15;
 }
 
 message IdPk {
@@ -111,6 +112,7 @@ message CodecAbility {
   bool av1 = 3;
   bool h264 = 4;
   bool h265 = 5;
+  bool mjpeg = 6;
 }
 
 message SupportedEncoding {
